@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskNotes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="midia/favicon.ico" type="image/x-icon">
+    <script src="scripts/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Task<span>Notes</span></h1>
+        <div id="search-container">
+            <i class="bi bi-search"></i>
+            <input type="text" id="search-input" placeholder="Search a note">
+        </div>
+        <button id="export-notes">
+            Export CSV <i class="bi bi-download"></i>
+        </button>
+    </header>
+    <div id="add-note-container">
+        <input type="text" id="note-content" placeholder="Place a note">
+         <button class="add-note"><i class="bi bi-plus-lg"></i></button>
+    </div>
+    <div id="notes-container">
+    </div>
+</body>
+</html>
